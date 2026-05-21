@@ -1,0 +1,10 @@
+# Dépendances Node.js (Ne jamais push ce dossier !)
+backend/node_modules/
+backend/package-lock.json
+backend/package.json
+
+# Fichiers d'environnement (Sécurité)
+.env
+
+# Fichiers OS
+.DS_Store

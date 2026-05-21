@@ -1,0 +1,19 @@
+# Dossiers Git
+.git
+.gitignore
+
+# Sécurité (Ne jamais mettre de secrets dans une image !)
+.env
+.env.*
+docker-compose*.yml
+
+# Dépendances locales Node.js (Le conteneur doit recréer les siennes)
+node_modules
+npm-debug.log
+
+# Fichiers OS et éditeurs de code
+.DS_Store
+.vscode/
+.idea/
+README.md
+images/
